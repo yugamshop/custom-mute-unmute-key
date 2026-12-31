@@ -3,6 +3,10 @@ A lightweight Windows tray app to mute or unmute the microphone with a custom ke
 
 Author: Rahul Sharma
 
+## Download
+
+[Download Custom Mute-Unmute Key for Windows](https://raw.githubusercontent.com/yugamshop/custom-mute-unmute-key/main/Custom%20Mute-Unmute%20Key.exe)
+
 ## Use
 
 1. Run the application and click **Choose shortcut**.
